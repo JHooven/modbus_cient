@@ -1,0 +1,9 @@
+[package]
+name = "modbus_cient"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+tokio-modbus = { version = "*", default-features = false, features = ["tcp"] }
+anyhow = "1"
